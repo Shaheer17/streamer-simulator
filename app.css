@@ -1,0 +1,29 @@
+:root{--bg:#F4F2F8;--ink:#1B1730;--mut:#5F5A74;--acc:#B8245F}
+@media (prefers-color-scheme:dark){:root{--bg:#14122A;--ink:#F3F0FF;--mut:#ACA6C8;--acc:#FF7AA8}}
+*{box-sizing:border-box;margin:0}
+body{background:var(--bg);color:var(--ink);font:400 18px/1.6 -apple-system,BlinkMacSystemFont,"SF Pro Text",system-ui,"Segoe UI",Roboto,sans-serif;-webkit-text-size-adjust:100%}
+.w{max-width:1040px;margin:0 auto;padding-left:24px;padding-right:24px}
+.top{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:24px;padding-bottom:24px}
+.brand{display:flex;align-items:center;gap:12px;font-weight:700;color:var(--ink);text-decoration:none}
+.brand img{width:40px;height:40px;border-radius:9px}
+a{color:var(--acc)}
+nav{display:flex;gap:16px}nav a{font-size:16px}
+.hero{padding-top:40px;padding-bottom:48px}
+h1{font-size:clamp(38px,7vw,68px);line-height:1.05;letter-spacing:-.025em;font-weight:800;max-width:14ch;text-wrap:balance}
+.lede{font-size:clamp(19px,2.4vw,22px);line-height:1.5;color:var(--mut);max-width:34em;margin:20px 0 28px}
+.badge{display:inline-block;border-radius:9px}.badge img{height:54px;width:auto;display:block}
+a:focus-visible{outline:3px solid var(--acc);outline-offset:4px}
+.fine{font-size:16px;color:var(--mut);margin-top:14px}
+.shots{display:flex;gap:16px;overflow-x:auto;padding:0 max(24px,calc((100vw - 992px)/2)) 24px;list-style:none}
+.shots img{display:block;width:240px;height:auto;border-radius:20px}
+.shots li{flex:none}
+main section{max-width:680px;padding:40px 0 0}
+h2{font-size:28px;line-height:1.2;letter-spacing:-.015em;margin-bottom:12px;text-wrap:balance}
+section p+p,section ul,section ol,ol+p{margin-top:12px}
+section ul,section ol{padding-left:22px}section li+li{margin-top:6px}
+dt{font-weight:700;margin-top:20px}dd{margin:4px 0 0;color:var(--mut)}
+main .others{list-style:none;padding:0;display:grid;gap:16px}main .others li{margin:0}
+.others a{display:flex;gap:14px;align-items:center;text-decoration:none;color:var(--ink)}
+.others img{width:56px;height:56px;border-radius:13px;flex:none}.others b{display:block}.others span span{color:var(--mut);font-size:16px;line-height:1.4;display:block}
+footer{margin-top:64px;padding-top:24px;padding-bottom:48px;color:var(--mut);font-size:15px}
+@media (max-width:480px){.shots img{width:200px}.hero{padding-top:16px}}
